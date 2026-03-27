@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+section{
+background-size: cover;
+background-image: url(./fireworks-flashing-in-the-night-sky-video.jpg);
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 730px;
+}
+.ho{
+border: solid 4px;
+padding: 100px;
+color: rgb(0, 0, 0);
+}
+
+button{
+width: 200px;
+background-color: rgb(0, 0, 0);
+color: white;
+height: 40px;
+}
+input{
+height: 30px;
+background-color: rgb(227, 207, 207);
+width: 250px;
+}
+
